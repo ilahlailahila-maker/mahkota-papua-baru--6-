@@ -1,0 +1,5 @@
+// Galat yang aman ditampilkan ke pengguna (pesan sudah berbahasa Indonesia).
+class AppError extends Error {
+  constructor(message, status = 400) { super(message); this.status = status; }
+}
+module.exports = { AppError };

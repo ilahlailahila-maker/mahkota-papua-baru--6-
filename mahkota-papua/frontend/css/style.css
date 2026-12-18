@@ -1,0 +1,219 @@
+:root{--arang:#1E1712;--tanah:#6B4A36;--kapur:#F2EBDD;--putih:#fff;--oker:#B24A2B;--krem:#E9DFCB;--pasir:#DDD0BA;--garis:#D6C7B0;--emas:#D9A441;--hint:rgba(0,0,0,.2)}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--kapur);color:var(--arang);font-size:16px;display:flex;justify-content:center}
+body.putih{background:var(--putih)}
+#app{width:100%;max-width:412px;min-height:100vh;padding:20px 29px 110px;display:flex;flex-direction:column}
+h1{font-size:24px;font-weight:800}
+h2{font-size:22px;font-weight:800;margin:20px 0 12px}
+img{display:block}
+.muted{color:var(--tanah);font-size:14px}
+.err{color:var(--oker);font-size:14px;min-height:20px;margin:8px 0}
+label{display:block;font-weight:600;font-size:18px;margin:22px 0 8px}
+input,textarea{width:100%;height:57px;padding:0 24px;border:1px solid var(--garis);border-radius:20px;background:var(--putih);font:400 20px 'Plus Jakarta Sans',sans-serif;color:var(--arang)}
+input::placeholder,textarea::placeholder{color:var(--hint)}
+textarea{height:63px;padding:8px 12px;resize:none}
+a{color:var(--oker);font-weight:600;text-decoration:none}
+svg{display:block}
+
+/* tombol */
+.btn{display:block;width:100%;height:57px;padding:0;border:0;border-radius:20px;background:var(--arang);color:var(--putih);font:800 22px 'Plus Jakarta Sans',sans-serif;line-height:57px;cursor:pointer;text-align:center;text-decoration:none;margin-top:14px}
+.btn.alt{background:var(--putih);color:var(--arang);border:1.5px solid var(--arang);line-height:54px;font-size:15px}
+.btn.sm{height:28px;line-height:28px;width:120px;margin:6px auto 0;font-size:14px}
+.btn.kecil{font-size:15px;font-family:'Inter',sans-serif;font-weight:700}
+
+/* masuk & daftar */
+.logo-img{width:72px;height:72px;border-radius:20px;object-fit:cover;background:#000;margin:88px auto 14px}
+.brand{text-align:center;font-size:28px;font-weight:800;color:var(--arang)}
+.auth-masuk{padding:0 12px}
+.auth-masuk h2{font-size:24px;margin:24px 0 12px -12px}
+.auth-masuk .sub{margin-left:-12px}
+.sub{color:var(--tanah);font-size:18px}
+.auth-masuk label{font-size:20px;margin:30px 0 8px}
+.ingat{display:flex;justify-content:space-between;align-items:center;margin-top:22px}
+.cek{display:flex;align-items:center;gap:10px;margin:0;font:400 15px 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+.cek input{appearance:none;width:26px;height:21px;padding:0;border-radius:5px;border:1px solid var(--garis);background:var(--putih);display:grid;place-items:center}
+.cek input:checked{background:var(--oker);border-color:var(--oker)}
+.cek input:checked::after{content:'';width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.lupa{font-size:15px;font-weight:600}
+.bawah{text-align:center;font-size:18px;color:#000;margin-top:24px}
+.bawah a{font-weight:600}
+.bawah a.tebal{font-weight:800}
+.auth-masuk .bawah{margin-top:100px}
+.top-daftar{display:flex;align-items:center;margin:19px 0 0;gap:0}
+.back-sm{width:49px;height:40px;border:0;border-radius:10px;background:var(--krem);color:var(--arang);display:grid;place-items:center;cursor:pointer}
+.mini-brand{margin-left:auto;display:flex;align-items:center;gap:10px;font-size:16px;font-weight:800}
+.mini-brand img{width:37px;height:37px;border-radius:10px;object-fit:cover;background:#000}
+.auth-daftar h1{font-size:26px;margin-top:30px}
+.auth-daftar .sub{margin-top:10px}
+.auth-daftar label{margin:26px 0 8px}
+.auth-daftar .btn{width:321px;margin:30px auto 0}
+
+/* bagian atas halaman */
+.top{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.back{background:var(--putih);border:0;border-radius:12px;width:46px;height:46px;cursor:pointer;display:grid;place-items:center;color:var(--arang);flex:none}
+.back.krem{background:var(--krem)}
+.top .gap{margin-left:auto;display:flex;gap:10px}
+
+/* beranda */
+.bar{display:flex;align-items:center;gap:6px;margin:0 -12px 12px}
+.bar img{width:38px;height:38px;border-radius:10px;object-fit:cover;background:#000;flex:none}
+.bar b{font-size:16px;font-weight:800;line-height:1.15;width:83px}
+.ikon-btn{margin-left:auto;width:49px;height:40px;border:0;border-radius:10px;background:var(--putih);display:grid;place-items:center;color:var(--arang);position:relative}
+.cari{position:relative}
+.cari svg{position:absolute;left:21px;top:18px;color:var(--arang);width:20px;height:20px}
+.cari input{padding-left:61px}
+.slider{width:338px;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:22px 0 0;scrollbar-width:none;position:relative}
+.slider::-webkit-scrollbar{display:none}
+.slide{flex:none;width:338px;height:160px;border-radius:24px;background:var(--arang);position:relative;overflow:hidden;scroll-snap-align:start}
+.slide small{position:absolute;left:20px;top:20px;color:var(--emas);font-size:12px;font-weight:700;letter-spacing:1px}
+.slide h3{position:absolute;left:20px;top:42px;width:168px;color:var(--putih);font-size:20px;font-weight:800;line-height:26px}
+.slide img{position:absolute;border:3px solid #fff;border-radius:14px;object-fit:cover;background:var(--pasir)}
+.slide .f1{left:200px;top:16px;width:84px;height:100px}
+.slide .f2{left:244px;top:48px;width:78px;height:100px}
+.dots{display:flex;gap:6px;margin:-26px 0 0 20px;height:6px;position:relative;z-index:1}
+.dots i{width:6px;height:6px;border-radius:3px;background:rgba(255,255,255,.4);transition:width .2s}
+.dots i.on{width:18px;background:#fff}
+.sec{font-size:20px;font-weight:600;margin:28px 0 12px 23px}
+.grid{display:grid;grid-template-columns:repeat(2,153px);justify-content:space-between;row-gap:14px;padding:0 4px}
+.card{background:var(--putih);border-radius:15px;padding:9px 7px 12px;text-decoration:none;color:var(--arang);display:block}
+.card .foto{height:159px;border-radius:20px;border:1px solid #000;background:var(--pasir);overflow:hidden}
+.card .foto img{width:100%;height:100%;object-fit:cover}
+.card b{display:block;font-size:14px;font-weight:800;margin:3px 4px 0;color:#000}
+.card .price{display:block;margin:1px 4px 0}
+.price{color:var(--oker);font-weight:800;font-size:14px}
+
+/* detail produk */
+.detail-top{display:flex;align-items:center;gap:10px;margin:13px -8px 18px}
+.detail-top h1{flex:1;text-align:center;font:700 16px 'Inter',sans-serif;margin-left:-10px}
+.utama{height:233px;border-radius:20px;border:1px solid #000;overflow:hidden;background:var(--pasir)}
+.utama img{width:100%;height:100%;object-fit:cover}
+.thumbs{display:flex;gap:14px;margin:20px -4px 0 -9px;align-items:flex-start}
+.thumbs button{padding:0;border:1px solid #000;border-radius:20px;overflow:hidden;background:var(--pasir);cursor:pointer;height:55px;flex:1}
+.thumbs button img{width:100%;height:100%;object-fit:cover}
+.thumbs button.on{outline:2px solid var(--oker);outline-offset:1px}
+.nama-d{font-size:24px;font-weight:800;color:#000;margin-top:8px}
+.harga-d{font-size:24px;font-weight:800;color:var(--oker)}
+.desc{font-size:10px;line-height:1.35;color:var(--tanah);margin:8px 0 10px}
+.jumlah{display:flex;align-items:center;margin:0 0 14px;gap:14px}
+.jumlah b{font:700 15px 'Inter',sans-serif;margin-right:auto}
+.qty{display:flex;align-items:center;gap:22px;font:700 18px 'Inter',sans-serif}
+.qty button{width:46px;height:46px;border:1px solid var(--garis);border-radius:14px;background:var(--putih);font:700 22px 'Inter',sans-serif;cursor:pointer}
+.qty button:disabled{opacity:.4;cursor:default}
+.stok{font:400 14px 'Inter',sans-serif;color:var(--tanah)}
+.aksi{display:flex;gap:12px}
+.aksi .btn{margin:0;flex:1;font:700 14px 'Inter',sans-serif;height:58px;line-height:54px}
+
+/* keranjang */
+.judul{display:flex;align-items:center;gap:14px;margin:30px -12px 20px}
+.judul h1{font-size:24px;font-weight:800}
+.item{background:var(--putih);border-radius:24px;padding:13px 16px 13px 13px;display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.item .foto{width:75px;height:85px;border-radius:5px;border:1px solid #000;background:var(--pasir);overflow:hidden;flex:none}
+.item .foto img{width:100%;height:100%;object-fit:cover}
+.item .info{flex:1}
+.item .info b{display:block;font-size:14px;font-weight:800;color:#000}
+.item .info .jml{font:400 13px 'Inter',sans-serif;color:var(--tanah)}
+.hapus{width:46px;height:46px;border:0;border-radius:14px;background:var(--krem);display:grid;place-items:center;color:var(--arang);cursor:pointer}
+.total-box{margin-top:auto;background:var(--putih);border-radius:24px;padding:20px 17px 17px;margin-bottom:60px}
+.total-box .baris{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.total-box .baris span{color:var(--tanah);font:400 15px 'Inter',sans-serif}
+.total-box .baris b{font:700 20px 'Inter',sans-serif}
+.total-box .btn{margin:0;height:55px;line-height:55px}
+
+/* checkout */
+.box{background:var(--putih);border-radius:24px;padding:16px;margin:0 -6px 12px}
+.box>b,.box>legend{display:block;font:700 15px 'Inter',sans-serif;color:var(--arang);margin-bottom:10px}
+.box label.l{font:700 12px 'Inter',sans-serif;color:var(--tanah);margin:8px 0 4px}
+.box input,.box textarea{font:400 14px 'Inter',sans-serif;padding:0 16px}
+.box input{height:45px}
+.box textarea{height:64px;padding:8px 8px}
+.dua{display:flex;gap:10px}
+.dua>div{flex:1}
+.opt{display:flex;align-items:center;gap:14px;font:400 14px 'Inter',sans-serif;margin:0;padding:12px 0;cursor:pointer;color:var(--arang)}
+.opt span{color:var(--tanah)}
+.opt input{appearance:none;width:19px;height:19px;padding:0;border:0;border-radius:50%;background:var(--krem);flex:none}
+.opt input:checked{background:var(--oker)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 0}
+.box.row{margin:12px -6px}
+.co-btn{margin:0 -6px}
+.co-btn .btn{font:700 15px 'Inter',sans-serif;height:53px;line-height:53px;margin-top:0}
+
+/* akun & berhasil */
+.logo{display:block;margin:30px auto 8px;text-align:center;font-size:30px;font-weight:800}
+.ceklis{text-align:center;font-size:80px;margin:30px 0 8px}
+
+/* menu bawah */
+#nav{position:fixed;bottom:0;width:100%;max-width:412px;height:84px;background:var(--putih);display:flex;justify-content:space-around;align-items:center;border-top:1px solid var(--pasir)}
+#nav[hidden]{display:none}
+#nav a{color:var(--tanah);font:700 12px 'Inter',sans-serif;display:flex;flex-direction:column;align-items:center;gap:6px}
+#nav a.on{color:var(--arang)}
+:focus-visible{outline:3px solid var(--oker);outline-offset:2px}
+
+/* ---- Pesanan dan dialog ---- */
+.judul-akun{font-size:24px;font-weight:800;margin:30px 0 16px}
+.tengah{text-align:center;margin-top:40px}
+.tabs{display:flex;gap:8px;margin:0 -29px 16px;padding:0 29px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;border:0;border-radius:20px;background:var(--krem);color:var(--arang);font:700 12px 'Inter',sans-serif;padding:8px 14px;cursor:pointer}
+.tabs button.on{background:var(--arang);color:var(--putih)}
+.po{background:var(--putih);border-radius:24px;padding:14px 16px;margin-bottom:12px}
+.po-row{display:flex;gap:12px;align-items:center}
+.po .info{flex:1}
+.po .info b{display:block;font-size:14px;font-weight:800;color:#000}
+.foto.kecil{width:48px;height:56px;border-radius:5px;border:1px solid #000;background:var(--pasir);overflow:hidden;flex:none}
+.foto.kecil img{width:100%;height:100%;object-fit:cover}
+.pill{display:inline-block;background:var(--arang);color:#fff;border-radius:20px;padding:4px 12px;font:700 11px 'Inter',sans-serif;border:0}
+.kecil-t{font-size:12px;margin-top:8px}
+.po .btn{height:42px;line-height:42px;margin-top:10px;font-size:14px}
+.po .btn.alt{line-height:39px}
+.po .btn.sm2{width:auto;display:inline-block;padding:0 18px;height:34px;line-height:34px;font-size:12px}
+.ulasan{margin-top:8px;display:flex;flex-direction:column;gap:2px}
+.ulasan p{font-size:12px;color:var(--tanah)}
+.ulasan svg{display:inline-block}
+.menu-row{display:flex;justify-content:space-between;align-items:center;background:var(--putih);border-radius:20px;padding:16px;margin-bottom:12px;color:var(--arang);font:600 15px 'Plus Jakarta Sans',sans-serif}
+.kosong{margin:auto 0;text-align:center;padding-bottom:80px}
+.kosong b{display:block;font-size:20px;font-weight:800}
+.kosong p{color:var(--tanah);font-size:14px;margin:8px 0 18px}
+label.l{font:700 12px 'Inter',sans-serif;color:var(--tanah);margin:12px 0 4px}
+.dua2{display:flex;gap:12px;margin-top:20px}
+.dua2 .btn{margin:0;flex:1;height:50px;padding:0 8px;display:flex;align-items:center;justify-content:center;font:700 13px 'Inter',sans-serif;line-height:1.2}
+.ovl{position:fixed;inset:0;background:rgba(30,23,18,.7);z-index:50;display:flex;justify-content:center}
+.ovl-modal{align-items:center}
+.bintang{display:flex;gap:6px;margin:14px 0 4px}
+.bintang svg{cursor:pointer}
+.toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:var(--arang);color:#fff;padding:12px 20px;border-radius:20px;font:600 13px 'Inter',sans-serif;z-index:60;max-width:340px;text-align:center}
+.ulasan .bt{display:flex;gap:2px}
+
+.dialog{background:#fff;width:100%;color:var(--arang);max-width:340px;margin:0 20px;border-radius:24px;padding:22px}
+.dialog h3{font-size:20px;font-weight:800;margin-bottom:6px}
+.dialog .muted{font-size:13px;line-height:1.45}
+
+/* ---- Alur pembeli sesuai diagram ---- */
+.tabs.fil{margin-bottom:14px}
+.qty.kecil-q{gap:12px;margin-top:6px;font-size:14px}
+.qty.kecil-q button{width:30px;height:30px;border-radius:10px;font-size:16px}
+.ceklis.kecil-c{font-size:44px;margin:24px 0 6px}
+.invoice b:first-child{letter-spacing:1px}
+.invoice hr{border:0;border-top:1px dashed var(--garis);margin:10px 0}
+.invoice .row{align-items:flex-start;font-size:14px}
+.invoice .row b{text-align:right}
+.invoice small{color:var(--tanah)}
+
+/* ---- Admin ---- */
+.logo-link{display:block;color:inherit}
+.auth-masuk .bawah.dekat{margin-top:18px;font-size:16px}
+.lencana{display:block;width:max-content;margin:8px auto 0;background:var(--oker);color:#fff;border-radius:20px;padding:3px 14px;font:800 12px 'Inter',sans-serif;letter-spacing:1px}
+.lencana.kiri{margin:22px 0 0}
+.keluar{margin-left:auto;height:40px;padding:0 16px;border:0;border-radius:10px;background:var(--putih);color:var(--arang);font:700 13px 'Inter',sans-serif;cursor:pointer}
+.stat{display:flex;gap:10px;margin-bottom:16px}
+.stat div{flex:1;background:var(--putih);border-radius:16px;padding:12px 8px;text-align:center}
+.stat b{display:block;font-size:22px;font-weight:800}
+.stat span{font:600 11px 'Inter',sans-serif;color:var(--tanah)}
+.isi-p{margin:10px 0 4px;font-size:13px}
+.isi-p .row{display:flex;justify-content:space-between;gap:10px;padding:3px 0}
+.dialog{max-height:90vh;overflow-y:auto}
+.dialog input,.dialog select,.dialog textarea{width:100%;height:42px;padding:0 12px;border:1px solid var(--garis);border-radius:12px;background:var(--putih);font:400 14px 'Plus Jakarta Sans',sans-serif;color:var(--arang)}
+.dialog textarea{height:90px;padding:8px 12px}
+.dialog input[type=file]{height:auto;padding:8px;font-size:12px}
+.dialog .dua{display:flex;gap:10px}
+.dialog .dua>div{flex:1;min-width:0}
+.pratinjau{width:64px;height:64px;object-fit:cover;border-radius:10px;margin-bottom:8px;background:var(--krem)}
